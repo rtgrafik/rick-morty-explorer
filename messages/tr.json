@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "Rick and Morty Keşifçisi | Karakterler",
+    "description": "Rick ve Morty evrenindeki tüm karakterleri keşfedin. Durum ve cinsiyete göre filtreleyin."
+  },
+  "navigation": {
+    "home": "Karakterler",
+    "ssrDemo": "SSR Demo",
+    "logoTitle": "Rick & Morty",
+    "logoSubtitle": "Karakter Keşifçisi"
+  },
+  "header": {
+    "selectionMode": "Seçim modu",
+    "selectedCount": "{count} seçili",
+    "compare": "Karşılaştır",
+    "done": "Bitti"
+  },
+  "hero": {
+    "version": "v2.0",
+    "apiCredit": "Rick and Morty API",
+    "title": "Karakter Keşifçisi",
+    "description": "Rick ve Morty evrenindeki tüm karakterleri keşfedin ve filtreleyin. Karakterleri karşılaştırmak veya detayları incelemek için seçin.",
+    "stats": {
+      "characters": "Karakter",
+      "episodes": "Bölüm",
+      "episodesApi": "Bölüm (API)",
+      "locations": "Konum"
+    }
+  },
+  "filters": {
+    "status": "Durum:",
+    "gender": "Cinsiyet:",
+    "allStatus": "Tüm Durumlar",
+    "allGenders": "Tüm Cinsiyetler",
+    "statusOptions": {
+      "alive": "Canlı",
+      "dead": "Ölü",
+      "unknown": "Bilinmiyor"
+    },
+    "genderOptions": {
+      "female": "Kadın",
+      "male": "Erkek",
+      "genderless": "Cinsiyetsiz",
+      "unknown": "Bilinmiyor"
+    },
+    "reset": "Sıfırla",
+    "activeFilters": "Aktif filtreler:"
+  },
+  "characterList": {
+    "charactersCount": "{count} karakter",
+    "pageInfo": "Sayfa {currentPage} / {totalPages}",
+    "filtered": "Filtreli",
+    "selectionMode": "Seçim modu",
+    "view": "Görünüm:",
+    "settings": "Ayarlar",
+    "apiCredit": "Veri kaynağı: {apiName}",
+    "compact": "Kompakt"
+  },
+  "characterCard": {
+    "viewDetails": "Detayları gör",
+    "maxSelectionReached": "En fazla 10 karakter seçilebilir",
+    "status": {
+      "alive": "Canlı",
+      "dead": "Ölü",
+      "unknown": "Bilinmiyor"
+    },
+    "gender": {
+      "male": "Erkek",
+      "female": "Kadın",
+      "genderless": "Cinsiyetsiz",
+      "unknown": "Bilinmiyor"
+    }
+  },
+  "emptyStates": {
+    "noResults": {
+      "title": "Karakter bulunamadı",
+      "description": "Mevcut filtrelerinize uygun karakter bulunamadı. Arama kriterlerinizi ayarlamayı deneyin veya tüm filtreleri temizleyin.",
+      "clearFilters": "Filtreleri Temizle",
+      "tip": "İpucu: Durum veya cinsiyet için \"Tümü\" seçeneğini seçerek aramanızı genişletmeyi deneyin"
+    },
+    "noData": {
+      "title": "Karakter mevcut değil",
+      "description": "Şu anda görüntülenecek karakter yok. Bu, API ile ilgili geçici bir sorun olabilir.",
+      "refresh": "Sayfayı Yenile"
+    }
+  },
+  "errors": {
+    "generic": {
+      "title": "Bir şeyler yanlış gitti",
+      "description": "Karakterler yüklenirken beklenmeyen bir hata oluştu.",
+      "tryAgain": "Tekrar Dene",
+      "goHome": "Ana Sayfaya Git"
+    },
+    "network": {
+      "title": "Bağlantı Hatası",
+      "description": "Rick and Morty API'ye bağlanılamıyor. Lütfen internet bağlantınızı kontrol edin ve tekrar deneyin."
+    },
+    "notFound": {
+      "title": "Karakterler Bulunamadı",
+      "description": "Aradığınız karakterler mevcut değil veya kaldırılmış.",
+      "viewAll": "Tüm Karakterleri Gör"
+    },
+    "api": {
+      "title": "API Hatası"
+    },
+    "page": {
+      "title": "Bir şeyler yanlış gitti",
+      "description": "Sayfa yüklenirken bir hata oluştu.",
+      "errorDetails": "Hata Detayları"
+    },
+    "inline": {
+      "retry": "Tekrar Dene"
+    }
+  },
+  "selectionPanel": {
+    "selected": "{count} seçili",
+    "selectOneMore": "1 tane daha seç",
+    "ready": "Hazır",
+    "comparing": "Karşılaştırılıyor...",
+    "compare": "Karşılaştır",
+    "clear": "Temizle",
+    "emptyState": "Karşılaştırma için karakterleri seçmek üzerine tıklayın",
+    "maxReached": "En fazla 10 karakter seçilebilir"
+  },
+  "hydration": {
+    "title": "Bu sayfa nasıl çalışır:",
+    "steps": [
+      "Sunucu QueryClient oluşturur ve veriyi önceden yükler",
+      "Veri serileştirilebilir duruma getirilir",
+      "HydrationBoundary durumu istemciye sağlar",
+      "İstemci useQuery ile hidrate edilmiş başlangıç verisini kullanır",
+      "TanStack Query arka plan güncellemelerini yönetir"
+    ],
+    "updating": "Güncelleniyor...",
+    "showingCharacters": "{count} / {total} karakter gösteriliyor",
+    "filtered": "(filtreli)",
+    "pageOf": "Sayfa {current} / {total}",
+    "dataSource": "Veri kaynağı: {source}",
+    "staleTime": "Eskime süresi: 60 saniye",
+    "initialData": "Başlangıç verisi: Sunucu taraflı ön yükleme",
+    "modal": {
+      "button": "SSR Demo",
+      "technicalDetails": "Teknik Detaylar",
+      "labels": {
+        "dataSource": "Veri Kaynağı",
+        "staleTime": "Eskime Süresi",
+        "initialData": "Başlangıç Verisi"
+      },
+      "values": {
+        "dataSource": "TanStack Query Cache",
+        "staleTime": "60 saniye",
+        "initialData": "Sunucu taraflı ön yükleme"
+      },
+      "status": {
+        "cacheReady": "Önbellek Hazır",
+        "liveUpdates": "Canlı Güncellemeler"
+      }
+    }
+  },
+  "pagination": {
+    "pageOf": "Sayfa {current} / {total}",
+    "firstPage": "İlk sayfaya git",
+    "previousPage": "Önceki sayfaya git",
+    "pageNumber": "{number}. sayfaya git",
+    "nextPage": "Sonraki sayfaya git",
+    "lastPage": "Son sayfaya git",
+    "prev": "Önceki",
+    "next": "Sonraki"
+  },
+  "theme": {
+    "toggleLight": "Açık moda geç",
+    "toggleDark": "Koyu moda geç",
+    "light": "Açık",
+    "dark": "Koyu",
+    "system": "Sistem"
+  },
+  "toast": {
+    "dismiss": "Kapat"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış.",
+    "goHome": "Ana sayfaya git"
+  },
+  "footer": {
+    "builtWith": "Next.js, TypeScript ve Tailwind CSS ile yapıldı",
+    "links": {
+      "nextjs": "Next.js",
+      "api": "API",
+      "github": "GitHub"
+    }
+  },
+  "language": {
+    "switcher": "Dil",
+    "en": "English",
+    "tr": "Türkçe"
+  },
+  "compare": {
+    "title": "Karakter Karşılaştırması",
+    "comparing": "{count} karakter karşılaştırılıyor",
+    "back": "Geri",
+    "clear": "Seçimi Temizle",
+    "gender": "Cinsiyet",
+    "species": "Tür",
+    "origin": "Köken",
+    "location": "Konum",
+    "episodes": "Bölümler",
+    "noCharacters": "Karşılaştırılacak karakter yok",
+    "selectCharacters": "Karşılaştırma için en az 2 karakter seçin.",
+    "goBack": "Geri Git",
+    "needMore": "Daha fazla karakter gerekli",
+    "selectMore": "Karşılaştırma için lütfen en az bir karakter daha seçin."
+  }
+}

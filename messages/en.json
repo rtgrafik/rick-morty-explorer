@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "Rick and Morty Explorer | Characters",
+    "description": "Browse all characters from the Rick and Morty universe. Filter by status and gender."
+  },
+  "navigation": {
+    "home": "Characters",
+    "ssrDemo": "SSR Demo",
+    "logoTitle": "Rick & Morty",
+    "logoSubtitle": "Character Explorer"
+  },
+  "header": {
+    "selectionMode": "Selection mode",
+    "selectedCount": "{count} selected",
+    "compare": "Compare",
+    "done": "Done"
+  },
+  "hero": {
+    "version": "v2.0",
+    "apiCredit": "Rick and Morty API",
+    "title": "Character Explorer",
+    "description": "Browse and filter through all characters from the Rick and Morty universe. Select characters to compare or explore details.",
+    "stats": {
+      "characters": "Characters",
+      "episodes": "Episodes",
+      "episodesApi": "Episodes (API)",
+      "locations": "Locations"
+    }
+  },
+  "filters": {
+    "status": "Status:",
+    "gender": "Gender:",
+    "allStatus": "All Status",
+    "allGenders": "All Genders",
+    "statusOptions": {
+      "alive": "Alive",
+      "dead": "Dead",
+      "unknown": "Unknown"
+    },
+    "genderOptions": {
+      "female": "Female",
+      "male": "Male",
+      "genderless": "Genderless",
+      "unknown": "Unknown"
+    },
+    "reset": "Reset",
+    "activeFilters": "Active filters:"
+  },
+  "characterList": {
+    "charactersCount": "{count} characters",
+    "pageInfo": "Page {currentPage} of {totalPages}",
+    "filtered": "Filtered",
+    "selectionMode": "Selection mode",
+    "view": "View:",
+    "settings": "Settings",
+    "apiCredit": "Data provided by {apiName}",
+    "compact": "Compact"
+  },
+  "characterCard": {
+    "viewDetails": "View details",
+    "maxSelectionReached": "Maximum 10 characters can be selected",
+    "status": {
+      "alive": "Alive",
+      "dead": "Dead",
+      "unknown": "Unknown"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "genderless": "Genderless",
+      "unknown": "Unknown"
+    }
+  },
+  "emptyStates": {
+    "noResults": {
+      "title": "No characters found",
+      "description": "We couldn't find any characters matching your current filters. Try adjusting your search criteria or clear all filters.",
+      "clearFilters": "Clear Filters",
+      "tip": "Tip: Try broadening your search by selecting \"All\" for status or gender"
+    },
+    "noData": {
+      "title": "No characters available",
+      "description": "There are no characters to display at the moment. This might be a temporary issue with the API.",
+      "refresh": "Refresh Page"
+    }
+  },
+  "errors": {
+    "generic": {
+      "title": "Something went wrong",
+      "description": "An unexpected error occurred while loading characters.",
+      "tryAgain": "Try Again",
+      "goHome": "Go Home"
+    },
+    "network": {
+      "title": "Connection Error",
+      "description": "Unable to connect to the Rick and Morty API. Please check your internet connection and try again."
+    },
+    "notFound": {
+      "title": "Characters Not Found",
+      "description": "The characters you're looking for don't exist or have been removed.",
+      "viewAll": "View All Characters"
+    },
+    "api": {
+      "title": "API Error"
+    },
+    "page": {
+      "title": "Something went wrong",
+      "description": "We encountered an error while loading the page.",
+      "errorDetails": "Error Details"
+    },
+    "inline": {
+      "retry": "Retry"
+    }
+  },
+  "selectionPanel": {
+    "selected": "{count} selected",
+    "selectOneMore": "Select 1 more",
+    "ready": "Ready",
+    "comparing": "Comparing...",
+    "compare": "Compare",
+    "clear": "Clear",
+    "emptyState": "Click characters to select them for comparison",
+    "maxReached": "Maximum 10 characters can be selected"
+  },
+  "hydration": {
+    "title": "How this page works:",
+    "steps": [
+      "Server creates QueryClient and prefetches data",
+      "Data is dehydrated into serializable state",
+      "HydrationBoundary provides state to client",
+      "Client uses useQuery with hydrated initial data",
+      "TanStack Query manages background updates"
+    ],
+    "updating": "Updating...",
+    "showingCharacters": "Showing {count} of {total} characters",
+    "filtered": "(filtered)",
+    "pageOf": "Page {current} of {total}",
+    "dataSource": "Data source: {source}",
+    "staleTime": "Stale time: 60 seconds",
+    "initialData": "Initial data from: Server-side prefetch",
+    "modal": {
+      "button": "SSR Demo",
+      "technicalDetails": "Technical Details",
+      "labels": {
+        "dataSource": "Data Source",
+        "staleTime": "Stale Time",
+        "initialData": "Initial Data"
+      },
+      "values": {
+        "dataSource": "TanStack Query Cache",
+        "staleTime": "60 seconds",
+        "initialData": "Server-side prefetch"
+      },
+      "status": {
+        "cacheReady": "Cache Ready",
+        "liveUpdates": "Live Updates"
+      }
+    }
+  },
+  "pagination": {
+    "pageOf": "Page {current} of {total}",
+    "firstPage": "Go to first page",
+    "previousPage": "Go to previous page",
+    "pageNumber": "Go to page {number}",
+    "nextPage": "Go to next page",
+    "lastPage": "Go to last page",
+    "prev": "Prev",
+    "next": "Next"
+  },
+  "theme": {
+    "toggleLight": "Switch to light mode",
+    "toggleDark": "Switch to dark mode",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "toast": {
+    "dismiss": "Dismiss"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go home"
+  },
+  "footer": {
+    "builtWith": "Built with Next.js, TypeScript & Tailwind CSS",
+    "links": {
+      "nextjs": "Next.js",
+      "api": "API",
+      "github": "GitHub"
+    }
+  },
+  "language": {
+    "switcher": "Language",
+    "en": "English",
+    "tr": "Türkçe"
+  },
+  "compare": {
+    "title": "Character Comparison",
+    "comparing": "Comparing {count} characters",
+    "back": "Back",
+    "clear": "Clear Selection",
+    "gender": "Gender",
+    "species": "Species",
+    "origin": "Origin",
+    "location": "Location",
+    "episodes": "Episodes",
+    "noCharacters": "No characters to compare",
+    "selectCharacters": "Please select at least 2 characters from the character list to compare.",
+    "goBack": "Go Back",
+    "needMore": "Need more characters",
+    "selectMore": "Please select at least one more character to compare."
+  }
+}

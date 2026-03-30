@@ -1,0 +1,27 @@
+#!/bin/sh
+# Commit message hook
+# Validates commit message format
+
+# Simple commit message validation
+commit_msg_file="$1"
+commit_msg=$(head -1 "$commit_msg_file")
+
+# Check commit message length
+if [ ${#commit_msg} -lt 10 ]; then
+  echo "❌ Commit message is too short (min 10 characters)"
+  exit 1
+fi
+
+# Check for conventional commit format (optional but recommended)
+# Pattern: type(scope): subject
+if ! echo "$commit_msg" | grep -qE "^(feat|fix|docs|style|refactor|test|chore|ci|build|perf)(\(.+\))?: .+$"; then
+  echo "⚠️  Warning: Commit message doesn't follow conventional commit format"
+  echo "   Expected format: type(scope): subject"
+  echo "   Types: feat, fix, docs, style, refactor, test, chore, ci, build, perf"
+  echo ""
+  echo "   Example: feat(characters): add character selection"
+  echo ""
+  # Don't fail, just warn
+fi
+
+echo "✅ Commit message looks good!"
