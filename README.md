@@ -172,3 +172,7 @@ const character = await fetchCharacterById(1);
 ## License
 
 MIT
+
+## Live Demo
+
+[View Live Demo](https://rick-morty-explorer-nu.vercel.app/tr)
